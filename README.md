@@ -1,18 +1,23 @@
 # Retail Customer Segmentation
 
-**Status:** In progress
-
 ## Question
 
 Which customers should an online retailer focus on, and what should it do for each group?
 
 ## Findings
 
-_To be added when the analysis is complete._
+![Share of customers and revenue by segment](images/segment_shares.png)
 
-- Customer segments:
-- Share of customers and revenue:
-- Recommended actions:
+- **Champions matter most.** They are 22% of customers but bring in 70% of revenue.
+- **At risk customers are worth winning back.** These 627 customers spent about £3,900 each, but half of them had not ordered in at least 128 days.
+- **Many customers never return.** 28% placed only one order in two years.
+
+| Segment | Customers | Share of revenue | Suggested action |
+| --- | --- | --- | --- |
+| Champions | 1,304 | 70.3% | Offer early access and a personal contact |
+| At risk | 627 | 15.0% | Contact them personally and offer a discount |
+| Casual | 1,060 | 4.7% | Follow up soon after each order |
+| Inactive | 2,887 | 10.0% | Send low-cost emails only |
 
 ## Data
 
@@ -20,15 +25,19 @@ _To be added when the analysis is complete._
 
 ## Method
 
-1. Combine both sheets of the Excel file and check for overlapping rows
-2. Set aside cancellations and rows with no customer ID, and report how many
-3. Score each customer from 1 to 5 on recency, frequency and spend
-4. Group the scores into named segments
-5. Compare each segment's share of customers and revenue
+1. Combined both sheets and removed 22,523 rows that appeared in both
+2. Left out rows with no customer ID or a price of zero or less
+3. Counted cancellations in spend, but not as orders
+4. Scored 5,878 customers from 1 to 5 on recency, frequency and spend
+5. Grouped them into four segments by how recently they bought and how valuable they are
 
 ## Limitations
 
-_To be added._
+- 15.1% of sales had no customer ID, so those buyers are not in any segment.
+- The data ends in December 2011. A store should rerun this on current data before sending offers.
+- I chose the cutoffs for "recent" and "high value". Different cutoffs would move some customers between segments.
+- Champions are partly defined by high spend, so a high share of revenue is expected.
+- The suggested actions have not been tested. An A/B test would show whether they work.
 
 ## How to run
 
