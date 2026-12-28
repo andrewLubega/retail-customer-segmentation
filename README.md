@@ -10,7 +10,7 @@ Which customers should an online retailer focus on, and what should it do for ea
 
 - **Champions matter most.** They are 22% of customers but bring in 70% of revenue.
 - **At risk customers are worth winning back.** These 627 customers spent about £3,900 each, but half of them had not ordered in at least 128 days.
-- **Many customers never return.** 28% placed only one order in two years.
+- **Many customers bought only once.** 28% placed a single order in the two years covered.
 
 | Segment | Customers | Share of revenue | Suggested action |
 | --- | --- | --- | --- |
